@@ -1,0 +1,6 @@
+{
+  "name": "Zippto Night Owl",
+  "description": "Executive business intelligence dashboard analyzing Zippto's midnight–4 AM grocery unit economics, city profitability, and free-delivery experiment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+duckdb>=0.9
+pytest>=7
+streamlit>=1.30
+plotly>=5.18
+reportlab>=4
+nbformat>=5
